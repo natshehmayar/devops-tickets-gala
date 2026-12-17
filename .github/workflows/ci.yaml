@@ -20,7 +20,7 @@ jobs:
       # Decision 4.2: one job, or two (fast, then the image with needs:)?
       - run: sh ci.sh
 
-job:
+jobs:
   checks:
     runs-on: ubuntu-24.04
     steps:
